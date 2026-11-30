@@ -1,73 +1,153 @@
+<h1 align="center">Hi, I'm Ashish Kamboj <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h1>
 
-<h1 align="center">Hi 👋, I'm Ashish Kamboj</h1>
-<h3 align="center">A passionate about developing and deploying end-to-end Machine Learning applications</h3>
+<h3 align="center">
+AI/ML Engineer • Python Developer • Building Production-Ready Intelligent Systems
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ashish-kamboj&label=Profile%20views&color=0e75b6&style=flat" alt="ashish-kamboj" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ashish-kamboj" alt="ashish-kamboj" /></a> </p>
-
-- 🌱 I’m currently learning **Deep Learning, NLP, Computer Vision**
-- 👯 I’m looking to collaborate on **Open source projects in python**
-- 👨‍💻 All of my projects are available at [Portfolio](https://ashish-kamboj.github.io/)
-- 💬 Ask me about **Python, ML Model deployment, Automation**
-- 📫 How to reach me **Email: ashu.009kamboj@gmail.com**
-- 📄 Know about my experiences [Portfolio](https://ashish-kamboj.github.io/)
-- ⚡ Fun fact **I am Fitness Freak**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ashish-kamboj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ashish-kamboj" height="30" width="40" /></a>
-<a href="https://kaggle.com/ashukamboj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="ashukamboj" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://ashish-kamboj.github.io/">Portfolio</a> •
+  <a href="https://linkedin.com/in/ashish-kamboj">LinkedIn</a> •
+  <a href="https://github.com/ashish-kamboj">GitHub</a> •
+  <a href="mailto:ashu.009kamboj@gmail.com">Email</a> •
+  <a href="https://kaggle.com/ashukamboj">Kaggle</a>
 </p>
 
-<h3 align="left">Skills:</h3>
-<h4 align="left">Programming Languages</h4>
-<a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-<a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ashish-kamboj&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/ashish-kamboj?label=Followers&style=for-the-badge&color=0e75b6" alt="GitHub followers"/>
+</p>
 
-<h4 align="left">Frontend Development</h4>
-<a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
- <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>  
-<a href="https://tailwindcss.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
- <a href="https://flask.palletsprojects.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> 
+---
 
-<h4 align="left">Big Data</h4>
-<a href="https://hadoop.apache.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> 
-<a href="https://hive.apache.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> 
+## About Me
 
-<h4 align="left">Databases</h4>
-<a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-<a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> 
-<a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-<a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a>
+I design and build **end-to-end machine learning and AI applications**, from data analysis and model development to deployment and monitoring.
 
-<h4 align="left">Data Visualization</h4>
- <a href="https://www.elastic.co/kibana" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> 
-<a href="https://grafana.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> 
+- Exploring **LLMs, RAG, Agentic AI, and LLMOps**
+- Working across **Machine Learning, Deep Learning, NLP, and Computer Vision**
+- Building reproducible pipelines with **MLOps, Docker, Kubernetes, and CI/CD**
+- Experienced in **EDA, experimentation, statistical analysis, and visualization**
+- Passionate about turning prototypes into scalable, production-ready systems
+- Preparing for **AI/ML Engineering, Data Science, and MLOps interviews**
+- Open to collaboration on meaningful open-source and applied AI projects
 
-<h4 align="left">AI/ML</h4>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
-<a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
-<a href="https://airflow.apache.org/" target="_blank" rel="noreferrer"> <img src="https://cwiki.apache.org/confluence/download/attachments/145723561/wordmark_2.svg?api=v2" alt="Apache Airflow" width="40" height="40"/> </a>
+---
 
-<h4 align="left">DevOps</h4>
-<a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
- <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a>
-<a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a>
-<a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
+## Featured Work
 
-<p></p>
-<a href="https://github.com/ashish-kamboj/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ashish-kamboj&theme=default&show_icons=true&hide=issues,contribs" />
-</a>
-<a href="https://github.com/ashish-kamboj/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kamboj&layout=compact&langs_count=10" />
-</a>
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/agentic-ai-workflows">Agentic AI Workflows</a></h3>
+      AI-agent-driven workflow automation using <b>n8n</b> and <b>CrewAI</b>.
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/llmops">LLMOps</a></h3>
+      Fine-tuning, evaluation, deployment, and <b>RAG-based solutions</b>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/mlops">MLOps</a></h3>
+      Production machine learning pipelines and end-to-end model deployment.
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/automl">AutoML</a></h3>
+      Multiple AutoML libraries for faster, lower-code model experimentation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/Data-Science">Data Science</a></h3>
+      Regression, classification, clustering, SVM, XGBoost, time series, and recommendation systems.
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/NLP">Natural Language Processing</a></h3>
+      Text analysis, named entity recognition, topic modeling, and NLP applications.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/deep-learning">Deep Learning</a></h3>
+      Neural network implementations and deep learning experiments.
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/ashish-kamboj/BigData-Analytics">Big Data Analytics</a></h3>
+      Large-scale data analysis and model building with <b>Hive and Spark</b>.
+    </td>
+  </tr>
+</table>
 
-<p class="aligncenter"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ashish-kamboj&" alt="ashish-kamboj" /></p>
+---
+
+## Technical Expertise
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,r" />
+</p>
+
+### AI / Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy" />
+  <img src="https://img.shields.io/badge/LLMs-4285F4?style=for-the-badge" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-8A2BE2?style=for-the-badge" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/NLP-2F80ED?style=for-the-badge" alt="NLP"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-23A455?style=for-the-badge" alt="Computer Vision"/>
+</p>
+
+### Data, Visualization & Web
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,html,css,bootstrap,flask" />
+  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop"/>
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</p>
+
+### DevOps & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,githubactions,jenkins,linux" />
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=numpy&logoColor=white" alt="MLflow"/>
+</p>
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashish-kamboj&show_icons=true&theme=transparent&hide_border=true&hide=issues,contribs" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kamboj&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ashish-kamboj&theme=transparent&hide_border=true" alt="GitHub streak"/>
+</p>
+
+---
+
+## More Projects
+
+- [QuickDA](https://github.com/ashish-kamboj/QuickDA) — Python modules for fast exploratory data analysis
+- [ML/DL Techniques](https://github.com/ashish-kamboj/ml-dl-techniques) — Feature engineering, cleaning, EDA, and model-building techniques
+- [ML Techniques](https://github.com/ashish-kamboj/ML-Techniques) — Reusable machine learning techniques
+- [Market Mix Modeling](https://github.com/ashish-kamboj/Market-Mix-Modeling) — Measuring marketing impact on e-commerce sales
+- [Python](https://github.com/ashish-kamboj/Python) — Python foundations and data analysis with NumPy/Pandas
+- [Learning Material](https://github.com/ashish-kamboj/learning-material) — Data science, ML, R, Python, and Spark resources
+- [Tech Simplified](https://github.com/ashish-kamboj/tech-simplified) — Simple explanations of tools and technology concepts
+- [Portfolio](https://github.com/ashish-kamboj/ashish-kamboj.github.io) — My personal career and projects portfolio
+- [CI/CD](https://github.com/ashish-kamboj/ci-cd) — CI/CD experiments and automation workflows
+- [Animation](https://github.com/ashish-kamboj/Animation) — Animated data visualizations in R
+
+---
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ashish-kamboj&theme=flat&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
+</p>
+
+<h3 align="center">💬 Let's build something impactful together</h3>
+<p align="center">
+  <i>Always interested in challenging AI/ML problems, open-source contributions, and opportunities to learn and grow.</i>
+</p>
