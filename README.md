@@ -118,8 +118,16 @@ I design and build **end-to-end machine learning and AI applications**, from dat
 ## GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashish-kamboj&theme=default&show_icons=true&hide=issues,contribs" alt="Ashish's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kamboj&layout=compact&langs_count=10" alt="Most used languages" />
+  <a href="https://github.com/ashish-kamboj/github-readme-stats">
+    <img align="center" src="https://github-readme-stats.vercel.app/api?username=ashish-kamboj&theme=default&show_icons=true&hide=issues,contribs" alt="Ashish's GitHub stats" />
+  </a>
+  <a href="https://github.com/ashish-kamboj/github-readme-stats">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kamboj&layout=compact&langs_count=10" alt="Most used languages" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ashish-kamboj" alt="Ashish's GitHub streak" />
 </p>
 
 ---
@@ -140,7 +148,7 @@ I design and build **end-to-end machine learning and AI applications**, from dat
 ---
 
 <p align="center">
-  <a href="https://github.com/ashish-kamboj">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
     <img src="https://github-profile-trophy.vercel.app/?username=ashish-kamboj" alt="Ashish's GitHub trophies" />
   </a>
 </p>
