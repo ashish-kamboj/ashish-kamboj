@@ -110,7 +110,7 @@ I design and build **end-to-end machine learning and AI applications**, from dat
 <p>
   <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,githubactions,jenkins,linux" />
   <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=numpy&logoColor=white" alt="MLflow"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
 </p>
 
 ---
@@ -118,12 +118,8 @@ I design and build **end-to-end machine learning and AI applications**, from dat
 ## GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashish-kamboj&show_icons=true&theme=transparent&hide_border=true&hide=issues,contribs" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kamboj&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Most used languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=ashish-kamboj&theme=transparent&hide_border=true" alt="GitHub streak"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashish-kamboj&theme=default&show_icons=true&hide=issues,contribs" alt="Ashish's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kamboj&layout=compact&langs_count=10" alt="Most used languages" />
 </p>
 
 ---
@@ -144,7 +140,9 @@ I design and build **end-to-end machine learning and AI applications**, from dat
 ---
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ashish-kamboj&theme=flat&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
+  <a href="https://github.com/ashish-kamboj">
+    <img src="https://github-profile-trophy.vercel.app/?username=ashish-kamboj" alt="Ashish's GitHub trophies" />
+  </a>
 </p>
 
 <h3 align="center">💬 Let's build something impactful together</h3>
